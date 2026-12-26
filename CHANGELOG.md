@@ -1,0 +1,5 @@
+- Discovery: documented mismatch between expected 2,000 rows and actual 25.
+- Foundation: SQLite grade/ticket schema and robust CSV parse for two extra empty fields.
+- Build: leak-aware imputation, PyTorch MLP and LSTM, latent PCA/KMeans, spaCy rules, Word2Vec, TextBlob and hybrid retrieval.
+- Integration: local HTTP service, n8n workflow export, test cases and Docker instructions.
+- Quality: record measured model/service results; verify Python and n8n runtime separately; 10 live webhook requests pass.
